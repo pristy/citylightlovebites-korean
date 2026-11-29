@@ -1,0 +1,12 @@
+# Backup & temporary files
+*.bak
+*.tmp
+*.log
+__pycache__/
+*.pyc
+saves/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
