@@ -4,6 +4,7 @@
 *.log
 __pycache__/
 *.pyc
+*.rpyc
 saves/
 
 # OS files

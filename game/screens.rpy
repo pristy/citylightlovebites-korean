@@ -128,7 +128,7 @@ screen say(who, what):
         key "K_F6" action Preference("auto-forward", "toggle")
 
         # Story scenes that hide the quick menu still need an Auto control.
-        if not quick_menu:
+        if not quick_menu and not coast6_story_sidebar_active():
             imagebutton:
                 id "dialogue_auto_forward"
                 xpos 8
@@ -304,7 +304,7 @@ style choice_button_text is default:
 ## The quick menu is displayed in-game to provide easy access to the out-of-game
 ## menus.
 
-screen quick_menu():
+screen quick_menu(coast6_override=False):
 
     ## Ensure this appears on top of other screens.
     zorder 100
@@ -355,8 +355,8 @@ screen quick_menu():
                 auto "gui/button/quick_menu/settings_%s.png"
                 action [SetVariable("preferences_return_to_main_menu", False), ShowMenu('preferences')]
                 tooltip __("Settings")
-    elif quick_menu and in_sandbox:
-        $ _show_task_tracker = tracked_task_panel_is_available()
+    elif in_sandbox and (quick_menu or coast6_override):
+        $ _show_task_tracker = not coast6_override and tracked_task_panel_is_available()
         if _show_task_tracker:
             use tracked_task_panel()
 
@@ -406,8 +406,14 @@ screen quick_menu():
 
 ## This code ensures that the quick_menu screen is displayed in-game, whenever
 ## the player has not explicitly hidden the interface.
+screen coast6_story_sidebar():
+    zorder 125
+    if not quick_menu and coast6_story_sidebar_visible():
+        use quick_menu(coast6_override=True)
+
 init python:
     config.overlay_screens.append("quick_menu")
+    config.overlay_screens.append("coast6_story_sidebar")
 
 default quick_menu = True
 default preferences_return_to_main_menu = False
@@ -758,6 +764,14 @@ screen main_menu_update_116():
                         vbox:
                             xsize 520
                             spacing 9
+
+                            text __(SEASON1_UPDATE_119_SCHEDULE):
+                                id "main_menu_update_119_schedule"
+                                size 20
+                                bold True
+                                line_spacing 6
+                                color "#ffffff"
+                                xmaximum 520
 
                             text __(SEASON1_UPDATE_119_INTRO):
                                 size 20
@@ -2228,7 +2242,7 @@ style pref_vbox:
 
 ## Touch builds use the same sandbox icon stack as desktop so the in-game
 ## interface stays consistent across PC and Android.
-screen quick_menu():
+screen quick_menu(coast6_override=False):
     variant "touch"
 
     zorder 100
@@ -2279,8 +2293,8 @@ screen quick_menu():
                 auto "gui/button/quick_menu/settings_%s.png"
                 action [SetVariable("preferences_return_to_main_menu", False), ShowMenu('preferences')]
                 tooltip __("Settings")
-    elif quick_menu and in_sandbox:
-        $ _show_task_tracker = tracked_task_panel_is_available()
+    elif in_sandbox and (quick_menu or coast6_override):
+        $ _show_task_tracker = not coast6_override and tracked_task_panel_is_available()
         if _show_task_tracker:
             use tracked_task_panel()
 

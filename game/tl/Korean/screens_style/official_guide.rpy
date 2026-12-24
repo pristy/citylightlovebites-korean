@@ -203,3 +203,10 @@ translate Korean strings:
     old "Track achievement"
     new "업적 추적"
 
+
+
+# v1.1.9.3 update additions
+translate Korean strings:
+
+    old "Complete Task 5 for all 17 characters, then read and reply to Milana's invitation. On Thursday at 16:00, select Milana at the Coastline Resort, or track her Task 6 and use Conscious Shuttle. After Yatou's opening scene, tap a pin on the party mini-map to visit a group."
+    new "17명 모든 캐릭터의 태스크 5를 완료한 뒤, 밀라나의 초대 메시지를 읽고 답장하세요. 목요일 16:00에 해안가 리조트에서 밀라나를 선택하거나, 밀라나의 태스크 6을 추적해 의식 셔틀을 이용하세요. 야토우의 오프닝 씬 이후에는 파티 미니맵의 핀을 눌러 각 그룹을 방문할 수 있습니다."

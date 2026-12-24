@@ -94,7 +94,7 @@ translate Korean linger_task_4_event_017:
 
 translate Korean linger_task_4_event_018:
     # Milana "Hehe, having quite a good time, aren't you? Win one more round against me and I'll forgive thirty percent of Linger's debt, then do that naughty little thing she just did for you myself. Dare to try?"
-    Milana "후후, 아주 즐거운 시간 보내고 있었네? 나한테 한 판 더 이기면 링거 빚 30%를 탕감해 주고, 방금 얘가 해준 그 야한 짓을 내가 직접 해줄게. 해볼 배짱 있어?"
+    Milana "후후, 아주 즐거운 시간 보내고 있었네? 나한테 한 판 더 이기면 링거 빚 30%%를 탕감해 주고, 방금 얘가 해준 그 야한 짓을 내가 직접 해줄게. 해볼 배짱 있어?"
 
 translate Korean linger_task_4_event_019:
     # player "Deal. Linger, I'll win your debt back for you."
@@ -118,7 +118,7 @@ translate Korean linger_task_4_event_020_auto:
 
 translate Korean linger_task_4_event_021:
     # Milana "All right, a bet is a bet. Thirty percent of Linger's debt is forgiven. Now it's my turn to deliver the other prize."
-    Milana "좋아, 내기는 내기니까. 링거 빚 30%는 탕감해 줄게. 이제 나머지 상을 내줄 차례네."
+    Milana "좋아, 내기는 내기니까. 링거 빚 30%%는 탕감해 줄게. 이제 나머지 상을 내줄 차례네."
 
 translate Korean linger_task_4_event_022:
     # Milana "Take your cock out. Linger was far too gentle rubbing you through your shorts. I won't be so gentle."
@@ -158,7 +158,7 @@ translate Korean linger_task_4_event_029:
 
 translate Korean linger_task_4_event_030:
     # Milana "Lick deeper. I've already cut what you owe me by thirty percent. Aren't you going to properly thank the Benefactor who won that money for you?"
-    Milana "더 깊숙이 핥아. 이미 빚 30%나 깎아줬잖아. 그 돈 따준 은인님한테 제대로 감사 인사해야지?"
+    Milana "더 깊숙이 핥아. 이미 빚 30%%나 깎아줬잖아. 그 돈 따준 은인님한테 제대로 감사 인사해야지?"
 
 translate Korean linger_task_4_event_031:
     # player "(Linger's tongue curls tightly around me while Milana's toes keep rubbing the base of my cock... I feel like I'm going to cum.)"

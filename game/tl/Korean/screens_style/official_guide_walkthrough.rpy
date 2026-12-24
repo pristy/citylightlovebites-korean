@@ -461,3 +461,25 @@ translate Korean strings:
     old "Party locations"
     new "파티 장소"
 
+
+
+# v1.1.9.3 update additions
+translate Korean strings:
+
+    old "After the opening, tap a pin on the party mini-map to visit that group. Choose Leave Party for Now to go back to free roam. To return, select Rejoin Party at Coastline / Resort. You can also check the Routine Calendar for the return location. Yoona's scene and the finale are still in development."
+    new "오프닝 이후 파티 미니맵의 핀을 눌러 각 그룹을 방문하세요. 자유 행동으로 돌아가려면 '잠시 파티 나가기'를 선택하세요. 돌아오려면 해안가 / 리조트에서 '파티 다시 합류하기'를 선택하면 되며, 일정 캘린더에서도 복귀 장소를 확인할 수 있습니다. 윤아의 장면과 피날레는 현재 개발 중입니다."
+
+    old "Replays after the party"
+    new "파티 후 다시 보기"
+
+    old "Finish a character's story to unlock its replay in Memory Fragments and Chapter 6 of Conscious Imagination where available. During a scene, use Connect to Conscious Imagination when it appears and Disconnect to return to the current world."
+    new "캐릭터 스토리를 완료하면 기억의 조각 다시 보기와 공개된 의식 상상 6장이 해금됩니다. 장면 중 '의식 상상 연결'이 표시되면 진입할 수 있으며, 연결 해제 버튼으로 현재 의식 세계로 돌아올 수 있습니다."
+
+    old "After Yatou's opening, meet Milana and Linger at the resort. Give both of them a massage and stay through their shared scene."
+    new "야토우의 오프닝 이후 리조트에서 밀라나와 링거를 만나세요. 두 사람 모두에게 마사지를 해 주고 합동 장면까지 진행하세요."
+
+    old "Choose who to see first, then follow the prompt to see the other. You can skip the phone puzzle. Each story counts separately."
+    new "먼저 만날 상대를 고른 뒤 안내에 따라 다른 한 사람도 찾아가세요. 휴대폰 퍼즐은 건너뛸 수 있으며, 두 스토리는 각각 별도로 집계됩니다."
+
+    old "Meet Oni at the pyramid daybed. Connect to Conscious Imagination when prompted, then finish her scene."
+    new "피라미드 데이베드에서 오니를 만나 안내에 따라 의식 상상에 연결한 뒤 장면을 끝까지 진행하세요."

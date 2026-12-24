@@ -15,13 +15,13 @@ translate Korean strings:
     new "더 불러오기"
 
     old "{u}{i}Loading Image...{i}{/u}"
-    new "{u}{i}이미지 불러오는 중...{i}{/u}"
+    new "{u}{i}이미지 불러오는 중...{/i}{/u}"
 
     old "{u}{i}Loading Audio...{i}{/u}"
-    new "{u}{i}오디오 불러오는 중...{i}{/u}"
+    new "{u}{i}오디오 불러오는 중...{/i}{/u}"
 
     old "{u}{i}Loading Video...{i}{/u}"
-    new "{u}{i}영상 불러오는 중...{i}{/u}"
+    new "{u}{i}영상 불러오는 중...{/i}{/u}"
 
     old "Go Back"
     new "뒤로 가기"

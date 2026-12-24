@@ -269,3 +269,88 @@ translate Korean strings:
     old "[Yuanyuan] · Current Consciousness World"
     new "[Yuanyuan] · 현재 의식 세계"
 
+
+
+# v1.1.9.3 update additions
+translate Korean strings:
+
+    old "Chairman's Special (One Member Only)"
+    new "대표님 특전 (단 한 사람 전용)"
+
+    old "One Fuck Clears the Debt (Paid in Flesh)"
+    new "한 번으로 빚 청산 (몸으로 갚기)"
+
+    old "Raise Those Fine Legs (Yours to Arrange)"
+    new "고운 다리 들어 올리기 (마음대로 다루기)"
+
+    old "Charged Straight In (Still Talking Tough)"
+    new "거침없이 직진 (입은 아직 빳빳)"
+
+    old "'Husband' Slips Out (Waited All Day)"
+    new "무심코 튀어나온 '여보' (하루 종일 기다림)"
+
+    old "Easing into Port (Already All the Way)"
+    new "천천히 입항 (이미 끝까지)"
+
+    old "As If No One's There (Little Yo's Watching)"
+    new "아무도 없는 듯 (작은 요요가 보는 중)"
+
+    old "Double Escort (Rides to the Hilt)"
+    new "이중 호위 (뿌리까지)"
+
+    old "Behind My Sister's Back (Let Her Hear)"
+    new "동생 몰래 제부와 (들어도 어쩔 수 없지)"
+
+    old "Praise the Squeeze (Clenching for Uncle)"
+    new "조임 칭찬 (이모부를 위한 조임)"
+
+    old "Same as Every Day (Force of Habit)"
+    new "매일 같아 (몸에 밴 습관)"
+
+    old "Pay Up, Boss (Efficiency First)"
+    new "보스, 정산 시간 (효율 제일)"
+
+    old "Follows Orders (Yours to Command)"
+    new "명령 복종 (시키는 대로)"
+
+    old "Knows the Way (One 'Honey' Does It)"
+    new "익숙한 손길 ('여보' 한 마디면 충분)"
+
+    old "Fuck First, Notes Later (Come Save Me)"
+    new "먼저 하고 기록은 나중에 (구하러 와)"
+
+    old "(She called me her brother-in-law there. What had happened between us in that world?)"
+    new "(거기서 날 제부라고 불렀어. 그 세계에선 우리 사이에 무슨 일이 있었던 거지?)"
+
+    old "(She called me her uncle there. She said it like she'd known me for years.)"
+    new "(거기서 날 이모부라고 불렀어. 마치 오래전부터 알아 온 사람처럼 말했지.)"
+
+    old "(She called me her husband without a second thought. How long had we been together there?)"
+    new "(아무 망설임 없이 날 여보라고 불렀어. 거기선 얼마나 오래 함께였던 걸까?)"
+
+    old "(She called me boss. I wonder how we came to work together in that world.)"
+    new "(날 보스라고 불렀어. 그 세계에선 어떻게 함께 일하게 된 걸까?)"
+
+    old "(In that world, I'm part of her private advisory board. How did I end up there?)"
+    new "(그 세계에서 난 그녀의 비공개 이사회 소속이야. 어쩌다 거기 있게 된 거지?)"
+
+    old "(She called me boss. What account did she want us to settle?)"
+    new "(날 보스라고 불렀어. 도대체 어떤 빚을 청산하려던 걸까?)"
+
+    old "(She called me her commanding officer. How did our roles change in that world?)"
+    new "(날 상관님이라고 불렀어. 그 세계에선 우리 관계가 어떻게 바뀐 거지?)"
+
+    old "(She called me her husband. Why did that place feel so familiar?)"
+    new "(날 여보라고 불렀어. 그곳이 왜 그렇게 낯익게 느껴졌을까?)"
+
+    old "(I need to remember how I reached this fragment. It might be my only way back to her.)"
+    new "(이 파편에 어떻게 닿았는지 기억해 둬야 해. 그녀에게 돌아갈 유일한 길일지도 몰라.)"
+
+    old "(She called me her husband. There was a whole life between us that I couldn't remember.)"
+    new "(날 여보라고 불렀어. 내가 기억하지 못하는 우리만의 삶이 그곳에 있었어.)"
+
+    old "(She called me her husband so naturally. I wonder how long she'd known me there.)"
+    new "(너무나 자연스럽게 날 여보라고 불렀어. 거기선 얼마나 오래 알고 지낸 걸까?)"
+
+    old "(She called me honey, too. What were we to each other in that world?)"
+    new "(그녀도 날 여보라고 불렀어. 그 의식 세계에서 우린 서로 어떤 사이였을까?)"

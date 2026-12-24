@@ -1,6 +1,6 @@
 # City Lights Love Bites (Season 1) 한국어 패치
 
-**City Lights Love Bites (Season 1)**의 비공식 한국어 패치입니다.
+**City Lights Love Bites (Season 1)**의 비공식 한국어 패치입니다. (`v1.1.9.3` 대응)
 
 ## 설치 방법
 

@@ -47,3 +47,37 @@ translate Korean strings:
     old "The remaining character stories and the party finale are still in development. The End Party button will become available once the finale is ready and you've visited every group."
     new "남은 캐릭터 스토리와 파티 피날레는 아직 개발 중입니다. 피날레가 준비되고 모든 그룹을 방문하고 나면 파티 종료 버튼이 활성화됩니다."
 
+
+
+# v1.1.9.3 update additions
+translate Korean strings:
+
+    old "[config.version] COASTLINE PARTY"
+    new "[config.version] 해안가 파티"
+
+    old "First off, thank you all for your support! I'll be traveling for work from December 6 to 21, then heading to India for a friend's wedding from January 1 to 12. In that time, I may only be able to wrap up Yoona's Task 6 and finish Yatou's Task 6 Conscious Imagination story to bring the party arc to a close."
+    new "먼저 여러분의 성원에 진심으로 감사드립니다! 12월 6일부터 21일까지는 출장, 1월 1일부터 12일까지는 친구 결혼식 참석차 인도에 다녀올 예정입니다. 그 기간에는 윤아의 과제 6 마무리와 야토우의 과제 6 의식 상상 스토리를 완성해 파티 에피소드를 매듭짓는 정도가 될 것 같습니다."
+
+    old "Milana's Coastline Party is still going. This update adds five Task 6 stories featuring nine characters, with Chinese voice acting on selected lines. After a story, you can browse its CG gallery or head straight back to the party. Thanks for sticking with me! Game version [config.version]."
+    new "밀라나의 해안가 파티가 계속됩니다! 이번 업데이트에서는 캐릭터 9명의 과제 6 스토리 5편과 엄선된 중국어 보이스가 추가되었습니다. 각 스토리를 마친 후에는 해당 CG 갤러리를 둘러보거나 곧바로 파티로 돌아갈 수 있습니다. 함께해 주셔서 감사합니다! 게임 버전 [config.version]."
+
+    old "AROUND THE PARTY"
+    new "파티 장소 안내"
+
+    old "After Yatou's opening scene, tap a pin on the party mini-map to go straight to that spot. You'll find Milana and Linger at the resort, Oni at the pyramid daybed, Jing and Tygina at the canopy table, Elisa and Emy at Beach Daybed 1, and Ella and Freya at the palm swing. Check the official guide for every location."
+    new "야토우의 오프닝 씬 이후 파티 미니맵의 핀을 누르면 해당 장소로 바로 이동할 수 있습니다. 밀라나와 링거는 리조트, 오니는 피라미드 데이베드, 징과 티기나는 캐노피 테이블, 엘리사와 에미는 비치 데이베드 1, 엘라와 프레야는 야자수 그네에 있습니다. 전체 위치는 공식 가이드를 확인하세요."
+
+    old "New this update: Ella & Freya, Elisa & Emy, Milana & Linger, Oni, and Jing & Tygina.\nAlso available: Yatou, Jiya & Jinlu, Mai & Yua, and Yuanyuan & Yoyo.\nIn development: Yoona."
+    new "이번 업데이트 추가: 엘라 & 프레야, 엘리사 & 에미, 밀라나 & 링거, 오니, 징 & 티기나.\n기존 이용 가능: 야토우, 지야 & 진루, 마이 & 유아, 위안위안 & 요요.\n개발 중: 윤아."
+
+    old "REPLAYS AND CONSCIOUS IMAGINATION"
+    new "다시 보기 및 의식 상상"
+
+    old "Replay finished stories from Memory Fragments. All 17 characters have Chapters 1–5 of Conscious Imagination. Chapter 6 unlocks after completing the corresponding Task 6 stories for Jiya, Jinlu, Mai, Yua, Yuanyuan, Yoyo, Ella, Freya, Elisa, Emy, Milana, Linger, Oni, Jing, and Tygina."
+    new "완료한 스토리는 기억의 조각에서 다시 볼 수 있습니다. 캐릭터 17명 전원의 의식 상상 1~5장이 개방되어 있으며, 지야·진루·마이·유아·위안위안·요요·엘라·프레야·엘리사·에미·밀라나·링거·오니·징·티기나의 6장은 각자의 과제 6 스토리를 완료하면 해금됩니다."
+
+    old "TAKING A BREAK"
+    new "잠시 쉬어가기"
+
+    old "Choose Leave Party for Now to return to free roam. Rejoin anytime from the Coastline Resort. Yoona's scene and the party finale are still in development."
+    new "'잠시 파티 나가기'를 선택하면 자유 행동으로 돌아가며, 언제든 해안 리조트에서 다시 합류할 수 있습니다. 윤아의 스토리와 파티 피날레는 현재 개발 중입니다."

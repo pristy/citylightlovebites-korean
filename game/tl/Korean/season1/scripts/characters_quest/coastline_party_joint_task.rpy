@@ -346,3 +346,64 @@ translate Korean strings:
     old "Return to the Coastline resort and choose Rejoin Party to continue."
     new "계속하려면 코스트라인 리조트로 돌아가 '파티 다시 합류하기'를 선택하세요."
 
+
+
+# v1.1.9.3 update additions
+translate Korean strings:
+
+    old "Womb-Warming Project (Heat In and Out)"
+    new "자궁 보온 프로그램 (안팎으로 따뜻하게)"
+
+    old "Extra Time for Heat (Warm It Inside)"
+    new "보온 연장 (안쪽까지 따뜻하게)"
+
+    old "One More Cup (Coffee Was a Cover)"
+    new "한 잔 더 (커피는 핑계)"
+
+    old "Tough Talk, Weak Legs (Not a Word)"
+    new "입은 빳빳, 다리는 후들 (비밀 엄수)"
+
+    old "Ulterior Motive (A Deeper Stretch)"
+    new "흑심 (더 깊은 스트레칭)"
+
+    old "Under the Teacher's Nose (Deeper Every Stretch)"
+    new "선생님 코앞에서 (점점 깊어지는 스트레칭)"
+
+    old "Best of Both Sides (She Wants Both)"
+    new "양손의 꽃 (둘 다 원해)"
+
+    old "Limited Participation (Symmetric Care)"
+    new "제한적 참여 (대칭 케어)"
+
+    old "Dressed for Trouble (Hormones Gone Wild)"
+    new "화근이 된 옷차림 (폭주하는 호르몬)"
+
+    old "From Spectator to Starter (Copycat Move)"
+    new "구경꾼에서 선수로 (따라 하기)"
+
+    old "Turned Straight on the Spot (Strike First)"
+    new "현장에서 바로 교정 (선제공격)"
+
+    old "Don't Go Soft Yet (Tag-Team Duty)"
+    new "아직 죽으면 안 돼 (교대 근무)"
+
+    old "Enforcer Breaks the Law (Forgot the Search)"
+    new "단속반의 일탈 (수사는 뒷전)"
+
+    old "The Principal Falls (Words Left Unsaid)"
+    new "무너진 학장님 (다 하지 못한 말)"
+
+    old "Fuck to Unlock"
+    new "몸으로 잠금 해제"
+
+    old "Mouth Versus Hands (A Deeper Exchange)"
+    new "입과 손은 따로 (더 깊은 교감)"
+
+    old "The Next Lesson by the Sea"
+    new "바닷바람 속 다음 수업"
+
+    old "Show Party Map"
+    new "파티 지도 펼치기"
+
+    old "Hide Party Map"
+    new "파티 지도 접기"
